@@ -1,0 +1,104 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey jarvis", "good morning", "good evening"],
+      "responses": ["Hello, how can I help you?", "Hi, I am Jarvis. What can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "exit", "quit", "stop", "shutdown jarvis"],
+      "responses": ["Goodbye!", "Jarvis shutting down. Have a nice day."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thank you", "thanks", "nice work"],
+      "responses": ["You're welcome.", "Happy to help."]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "who are you", "introduce yourself"],
+      "responses": ["I am Jarvis, your AI voice assistant."]
+    },
+    {
+      "tag": "time",
+      "patterns": ["what time is it", "tell me the time", "current time"],
+      "responses": ["The current time is"]
+    },
+    {
+      "tag": "date",
+      "patterns": ["what is today's date", "tell me the date", "current date"],
+      "responses": ["Today's date is"]
+    },
+    {
+      "tag": "open_youtube",
+      "patterns": ["open youtube", "start youtube", "launch youtube"],
+      "responses": ["Opening YouTube."]
+    },
+    {
+      "tag": "open_google",
+      "patterns": ["open google", "start google", "launch google"],
+      "responses": ["Opening Google."]
+    },
+    {
+      "tag": "open_notepad",
+      "patterns": ["open notepad", "start notepad", "launch notepad"],
+      "responses": ["Opening Notepad."]
+    },
+    {
+      "tag": "open_calculator",
+      "patterns": ["open calculator", "start calculator", "launch calculator"],
+      "responses": ["Opening Calculator."]
+    },
+    {
+      "tag": "search_google",
+      "patterns": ["search on google", "google search", "search something"],
+      "responses": ["What should I search on Google?"]
+    },
+    {
+      "tag": "search_youtube",
+      "patterns": ["search on youtube", "play on youtube", "youtube search"],
+      "responses": ["What should I search on YouTube?"]
+    },
+    {
+      "tag": "wikipedia",
+      "patterns": ["search wikipedia", "tell me about", "who is", "what is"],
+      "responses": ["Searching Wikipedia."]
+    },
+    {
+      "tag": "screenshot",
+      "patterns": ["take screenshot", "capture screen", "screen shot"],
+      "responses": ["Taking screenshot."]
+    },
+    {
+      "tag": "volume_up",
+      "patterns": ["increase volume", "volume up", "raise volume"],
+      "responses": ["Increasing volume."]
+    },
+    {
+      "tag": "volume_down",
+      "patterns": ["decrease volume", "volume down", "lower volume"],
+      "responses": ["Decreasing volume."]
+    },
+    {
+      "tag": "mute",
+      "patterns": ["mute volume", "mute sound", "turn off sound"],
+      "responses": ["Muting volume."]
+    },
+    {
+      "tag": "system_shutdown",
+      "patterns": ["shutdown laptop", "turn off computer", "shutdown system"],
+      "responses": ["Shutting down the system."]
+    },
+    {
+      "tag": "system_restart",
+      "patterns": ["restart laptop", "restart computer", "restart system"],
+      "responses": ["Restarting the system."]
+    },
+    {
+      "tag": "system_lock",
+      "patterns": ["lock laptop", "lock computer", "lock system"],
+      "responses": ["Locking the system."]
+    }
+  ]
+}

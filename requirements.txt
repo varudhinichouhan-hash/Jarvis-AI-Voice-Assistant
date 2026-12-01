@@ -1,0 +1,9 @@
+tensorflow
+numpy
+nltk
+SpeechRecognition
+pyttsx3
+pyautogui
+wikipedia
+requests
+pyaudio
